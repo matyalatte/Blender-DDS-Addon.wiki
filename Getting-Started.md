@@ -40,3 +40,13 @@ If you want to use the CPU codec, you should enable the `Allow Slow Codec` optio
 Please see here if you will use cubemaps.  
 
 [Cubemaps · matyalatte/Blender-DDS-Addon Wiki](https://github.com/matyalatte/Blender-DDS-Addon/wiki/Cubemaps)  
+
+## Uninstallation
+You can't remove the addon after Blender load it.  
+If you want to uninstall it, you should fllow the steps below.
+
+1. Uncheck the checkbox to disable the addon. (`Preferences > Addons > DDS textures`)
+1. Restart Blender.
+1. Remove the addon. (`Preferences > Addons > DDS textures`)
+
+![uninstall](https://user-images.githubusercontent.com/69258547/199790870-ba86a1f8-02d7-4f06-8bce-6810800bf869.png)
