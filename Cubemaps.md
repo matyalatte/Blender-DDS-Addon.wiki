@@ -1,0 +1,43 @@
+Cubemap is an array of 6 textures for faces of a cube.  
+It's used in many games as a skybox, a reflection probe, etc.  
+But Blender doesn't support non-2D textures.  
+So, the addon will read it as a concatenated 2D texture.  
+
+## Layouts
+
+The addon supports the following layouts for cubemap faces.
+
+### Cross
+
+Place faces in a cube net.  
+Note that a cubemap only supports one of the two layouts.  
+Or you should rotate -Z face by 180 degrees.  
+
+<img src=https://user-images.githubusercontent.com/69258547/199758427-9b8259cf-11df-458f-9a82-724628853d52.png width=200>
+<img src=https://user-images.githubusercontent.com/69258547/199758690-87c31d91-76e6-4c8c-b510-efa990243fa4.png height=200>  
+
+### Cross (Flip -Z)
+
+Use cross layouts but rotate -Z face by 180 degrees.  
+
+<img src=https://user-images.githubusercontent.com/69258547/199757958-403148ca-2d28-49b9-8527-30846cb30d1f.png width=200>
+<img src=https://user-images.githubusercontent.com/69258547/199759139-c76a4268-ce71-4b7c-96e5-6d34c16bfb0b.png height=200>  
+
+### Strip
+
+Place faces in a row.  
+
+<img src=https://user-images.githubusercontent.com/69258547/199760639-2802b32e-0a84-42d1-a939-ca004cb7b8fc.png width=200>
+<img src=https://user-images.githubusercontent.com/69258547/199760662-f1b51c6b-7526-4816-b1d6-1b1d45d3a906.png height=200>  
+
+## Import
+You can import cubemaps in the same way as 2D textures.  
+And you can select one of the layouts with `Layout for Cubemap Faces` option.  
+![import](https://user-images.githubusercontent.com/69258547/199765701-b0fab627-002e-481c-bcf2-5a9a933b0b81.png)  
+
+## Export
+You should check `Export as Cubemap` when exporting cubemaps.  
+You don't need to select a layout because the addon will determine the layout from texture size.  
+(But you should select one of the `Cross (Flip -Z)` layouts if you want to flip -Z face.)  
+
+![exoprt](https://user-images.githubusercontent.com/69258547/199766574-23ea4d7a-c0cd-4be1-83b3-4ed129442bb9.png)
