@@ -42,8 +42,6 @@ Please see here if you will use cubemaps.
 [Cubemaps · matyalatte/Blender-DDS-Addon Wiki](https://github.com/matyalatte/Blender-DDS-Addon/wiki/Cubemaps)  
 
 ## Uninstallation
-You can't remove the addon after Blender load it.  
-If you want to uninstall it, you should fllow the steps below.
 
 1. Uncheck the checkbox to disable the addon. (`Preferences > Addons > DDS textures`)
 1. Restart Blender.
