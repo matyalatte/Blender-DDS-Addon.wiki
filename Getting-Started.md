@@ -30,8 +30,13 @@
 1. Select a DXGI format from the drop down. (The default value is `BC1_UNORM`)
 1. Select a file path for the DDS.
 
-## About `Allow Slow Codec` option
+## About `Allow Slow Codec` Option
 `Allow Slow Codec` is an export option for BC6 and BC7 formats.  
 The addon will discard the export operation for BC6 or BC7 if it can NOT use GPU.  
 Because the CPU codec will use a very slow function for them.  
 If you want to use the CPU codec, you should enable the `Allow Slow Codec` option.  
+
+## About Cubemaps
+Please see here if you will use cubemaps.  
+
+[Cubemaps · matyalatte/Blender-DDS-Addon Wiki](https://github.com/matyalatte/Blender-DDS-Addon/wiki/Cubemaps)  
