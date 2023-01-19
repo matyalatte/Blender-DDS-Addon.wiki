@@ -1,4 +1,4 @@
-Cubemap is an array of 6 textures for faces of a cube.  
+Cubemap is an array of 6 textures for cube faces.  
 It's used in many games as skyboxes, reflection probes, etc.  
 The addon will read it as a concatenated 2D texture because Blender only supports 2D textures.  
 
@@ -36,7 +36,8 @@ And you can select one of the layouts with `Layout for Cubemap Faces` option.
 ![import](https://user-images.githubusercontent.com/69258547/199765701-b0fab627-002e-481c-bcf2-5a9a933b0b81.png)  
 
 ## Export
-You should check `Export as Cubemap` when exporting cubemaps.  
+You should check `Is Cubemap` when exporting cubemaps.  
 And You should select a layout with `Layout for Cubemap Faces` option.  
 
-![exoprt](https://user-images.githubusercontent.com/69258547/199766574-23ea4d7a-c0cd-4be1-83b3-4ed129442bb9.png)
+![export](https://user-images.githubusercontent.com/69258547/213454584-166b9671-9bdb-4a94-a504-6df0f8f4f3dc.png)  
+
