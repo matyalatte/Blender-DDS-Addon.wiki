@@ -34,7 +34,7 @@ You can check them on the DDS panel.
 
 1. Open the image editor.
 1. Open the DDS panel.
-1. Edit custom properties if you want to.
+1. Edit custom properties if you want to. (They will be used as export options.)
 1. Click `Export Selected Image` and select a file path.
 1. Or click `Export All Images` and select a directory.
 
