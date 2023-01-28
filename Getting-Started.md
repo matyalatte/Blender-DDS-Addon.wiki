@@ -54,8 +54,9 @@ Please see here if you will use cubemaps.
 
 ## Uninstallation
 
-1. Uncheck the checkbox to disable the addon. (`Preferences > Addons > DDS textures`)
-1. Restart Blender.
-1. Remove the addon. (`Preferences > Addons > DDS textures`)
+1. Uncheck the checkbox to disable the addon. (`Preferences > Addons > DDS textures`)  
+1. Click `Remove` to remove the installed files.  
 
-![uninstall](https://user-images.githubusercontent.com/69258547/199790870-ba86a1f8-02d7-4f06-8bce-6810800bf869.png)
+![uninstall](https://user-images.githubusercontent.com/69258547/199790870-ba86a1f8-02d7-4f06-8bce-6810800bf869.png)  
+
+> If you get an error when removing the addon, restart Blender and try to remove it again.  
