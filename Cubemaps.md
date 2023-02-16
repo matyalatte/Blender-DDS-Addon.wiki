@@ -31,13 +31,19 @@ Place faces in a row.
 <img src=https://user-images.githubusercontent.com/69258547/199760662-f1b51c6b-7526-4816-b1d6-1b1d45d3a906.png height=200>  
 
 ## Import
+
 You can import cubemaps in the same way as 2D textures.  
 And you can select one of the layouts with `Layout for Cubemap Faces` option.  
 ![import](https://user-images.githubusercontent.com/69258547/199765701-b0fab627-002e-481c-bcf2-5a9a933b0b81.png)  
 
 ## Export
-You should check `Is Cubemap` when exporting cubemaps.  
-And You should select a layout with `Layout for Cubemap Faces` option.  
 
-![export](https://user-images.githubusercontent.com/69258547/213454584-166b9671-9bdb-4a94-a504-6df0f8f4f3dc.png)  
+You should select `Cube` or `Cube Array` as `Type` property.  
+And You should select one of the layout with `Layout for Cubemap Faces` property.  
+![export](https://user-images.githubusercontent.com/69258547/219371383-5eea98aa-3d24-42ee-8e0e-5760303fdcb6.png)  
 
+## Cubemap Array
+
+A DDS file can store an array of cubemaps.  
+The addon will load it as multiple 2D textures.  
+See [here](https://github.com/matyalatte/Blender-DDS-Addon/wiki/Texture-Arrays) for the details.  
