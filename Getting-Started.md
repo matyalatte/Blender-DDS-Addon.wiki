@@ -47,10 +47,12 @@ The addon will discard the export operation for them if it can NOT use GPU.
 Because the CPU codec will use a very slow function for them.  
 If you want to use the slow codec, you should enable the `Allow Slow Codec` option.  
 
-## About Cubemaps
-Please see here if you will use cubemaps.  
+## About Non-2D Textures
+The addon supports non-2D textures except for partial cubemaps.  
+See the other pages for the details.  
 
-[Cubemaps · matyalatte/Blender-DDS-Addon Wiki](https://github.com/matyalatte/Blender-DDS-Addon/wiki/Cubemaps)  
+- [Cubemaps](https://github.com/matyalatte/Blender-DDS-Addon/wiki/Cubemaps)  
+- [Texture Arrays](https://github.com/matyalatte/Blender-DDS-Addon/wiki/Texture-Arrays)  
 
 ## Uninstallation
 
