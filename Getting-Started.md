@@ -41,13 +41,13 @@ You can check them on the DDS panel.
 > If you have images that you don't want to export, use `None` as DXGI format.  
 > The addon will skip the images when executing `Export All Images` operation.  
 
-## About `Allow Slow Codec` Option
+## `Allow Slow Codec` Option
 `Allow Slow Codec` is an export option for BC6 and BC7 formats.  
 The addon will discard the export operation for them if it can NOT use GPU.  
 Because the CPU codec will use a very slow function for them.  
 If you want to use the slow codec, you should enable the `Allow Slow Codec` option.  
 
-## About Non-2D Textures
+## Non-2D Textures
 The addon supports non-2D textures except for partial cubemaps.  
 See the other pages for the details.  
 
