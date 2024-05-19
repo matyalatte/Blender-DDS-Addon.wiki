@@ -18,6 +18,15 @@
 1. Click `Import Files` and select `.dds` files.
 1. Or click `Import from a Directory` and select a directory.
 
+## Drag and Drop Import
+
+With Blender 4.1 or later, you can drop dds files onto the addon's panel to import them.
+
+> [!WARNING]
+> Do NOT drop files on the image editor. It calls built-in functions to import dds.
+
+![dnd](https://github.com/matyalatte/Blender-DDS-Addon/assets/69258547/9d169faa-218e-4fa5-974d-3c54bf5982f6)
+
 ## Custom Properties
 ![CustomProps](https://user-images.githubusercontent.com/69258547/213448960-d1c113d8-44fc-4780-acdd-5b561861e708.png)  
 The addon can store meta data (e.g. DXGI format) for each image.  
