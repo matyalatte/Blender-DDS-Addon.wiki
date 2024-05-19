@@ -25,7 +25,7 @@ With Blender 4.1 or later, you can drop dds files onto the addon's panel to impo
 > [!WARNING]
 > Do NOT drop files on the image editor. It calls built-in functions to import dds.
 
-![dnd](https://github.com/matyalatte/Blender-DDS-Addon/assets/69258547/9d169faa-218e-4fa5-974d-3c54bf5982f6)
+![dnd](https://github.com/matyalatte/Blender-DDS-Addon/assets/69258547/47b7534b-e197-4743-93b9-4d7ffa7d0969)
 
 ## Custom Properties
 ![CustomProps](https://user-images.githubusercontent.com/69258547/213448960-d1c113d8-44fc-4780-acdd-5b561861e708.png)  
