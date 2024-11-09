@@ -24,6 +24,7 @@ The extra textures (`array-1` and `array-2`) will have `None` as DXGI formats.
 So, they won't be exported as DDS files.  
 ![none](https://user-images.githubusercontent.com/69258547/219364138-7fb7360f-c514-4411-850b-7c8bda7fe4de.png)  
 
+> [!Note]
 > If you want to make a texture array from scratch, select one of the DXGI formats, and select one of non-2D formats as `Type` property.  
 > Then, you can edit the `Extra textures` property.
 
