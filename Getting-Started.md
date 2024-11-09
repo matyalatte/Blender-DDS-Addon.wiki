@@ -29,12 +29,12 @@ With Blender 4.1 or later, you can drop dds files onto the addon's panel to impo
 
 ## Custom Properties
 ![CustomProps](https://user-images.githubusercontent.com/69258547/213448960-d1c113d8-44fc-4780-acdd-5b561861e708.png)  
-The addon can store meta data (e.g. DXGI format) for each image.  
-You can check them on the DDS panel.  
+The addon can store meta data (e.g. DXGI format) for each image. You can see them on the DDS panel.  
 
-> If you don't want to use custom properties, uncheck `Use Custom Properties` in the addon's preferences.  
-> (Edit > Preferences > Add-ons > Imoprt-Export: DDS textures)  
-> It'll remove the DDS properties from Image objects  
+> [!Note]
+> If you don't want to use custom properties, uncheck `Use Custom Properties` in the addon's preferences
+> (Edit > Preferences > Add-ons > Imoprt-Export: DDS textures).
+> It'll remove the DDS properties from Image objects.  
 > ![Setting](https://user-images.githubusercontent.com/69258547/213449902-c4078cfc-1e4a-4c3a-9c99-27f0661b2704.png)  
 
 ## Export
@@ -47,14 +47,12 @@ You can check them on the DDS panel.
 1. Click `Export Selected Image` and select a file path.
 1. Or click `Export All Images` and select a directory.
 
-> If you have images that you don't want to export, use `None` as DXGI format.  
+> [!Note]
+> If you have images that you don't want to export, use `None` as DXGI format.
 > The addon will skip the images when executing `Export All Images` operation.  
 
 ## `Allow Slow Codec` Option
-`Allow Slow Codec` is an export option for BC6 and BC7 formats.  
-The addon will discard the export operation for them if it can NOT use GPU.  
-Because the CPU codec will use a very slow function for them.  
-If you want to use the slow codec, you should enable the `Allow Slow Codec` option.  
+`Allow Slow Codec` is an export option for BC6 and BC7 formats. The addon will discard the export operation for them if it can NOT use GPU, as the CPU codec will use a very slow function for them. If you want to use the slow codec, you should enable the `Allow Slow Codec` option.  
 
 ## Non-2D Textures
 The addon supports non-2D textures except for partial cubemaps.  
@@ -70,4 +68,5 @@ See the other pages for the details.
 
 ![uninstall](https://user-images.githubusercontent.com/69258547/199790870-ba86a1f8-02d7-4f06-8bce-6810800bf869.png)  
 
+> [!Note]
 > If you get an error when removing the addon, restart Blender and try to remove it again.  
