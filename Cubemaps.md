@@ -1,13 +1,13 @@
-Cubemap is an array of 6 textures for cube faces.  
-It's used in many games as skyboxes, reflection probes, etc.  
-The addon will read it as a concatenated 2D texture because Blender only supports 2D textures.  
+Cubemap is an array of 6 textures for cube faces.
+It's used in many games as skyboxes, reflection probes, etc.
+The addon reads it as a concatenated 2D texture because Blender only supports 2D textures.  
 
 ## Layouts
 
 The addon supports the following layouts for cubemap faces.  
-But please note that a cubemap does not support all layouts.  
+However, please note that a cubemap does not support all layouts.  
 (Because the actual layout is arbitrary, and some layouts have different face rotations than others.)  
-If you select the wrong layout, the addon will place faces with wrong rotations.  
+If you select the wrong layout, the addon places faces with wrong rotations.  
 
 ### Cross
 
@@ -45,5 +45,5 @@ And You should select one of the layout with `Layout for Cubemap Faces` property
 ## Cubemap Array
 
 A DDS file can store an array of cubemaps.  
-The addon will load it as multiple 2D textures.  
+The addon loads it as multiple 2D textures.  
 See [here](https://github.com/matyalatte/Blender-DDS-Addon/wiki/Texture-Arrays) for the details.  
