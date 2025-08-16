@@ -34,7 +34,7 @@ The addon can store meta data (e.g. DXGI format) for each image. You can see the
 > [!Note]
 > If you don't want to use custom properties, uncheck `Use Custom Properties` in the addon's preferences
 > (Edit > Preferences > Add-ons > Imoprt-Export: DDS textures).
-> It'll remove the DDS properties from Image objects.  
+> It removes the DDS properties from Image objects.  
 > ![Setting](https://user-images.githubusercontent.com/69258547/213449902-c4078cfc-1e4a-4c3a-9c99-27f0661b2704.png)  
 
 ## Export
@@ -49,10 +49,10 @@ The addon can store meta data (e.g. DXGI format) for each image. You can see the
 
 > [!Note]
 > If you have images that you don't want to export, use `None` as DXGI format.
-> The addon will skip the images when executing `Export All Images` operation.  
+> The addon skips the images when executing `Export All Images` operation.  
 
 ## `Allow Slow Codec` Option
-`Allow Slow Codec` is an export option for BC6 and BC7 formats. The addon will discard the export operation for them if it can NOT use GPU, as the CPU codec will use a very slow function for them. If you want to use the slow codec, you should enable the `Allow Slow Codec` option.  
+`Allow Slow Codec` is an export option for BC6 and BC7 formats. The addon discards the export operation for them if GPU is unavailable, as the CPU codec is extremely slow. If you want to use the slow codec, you should enable the `Allow Slow Codec` option.  
 
 ## Non-2D Textures
 The addon supports non-2D textures except for partial cubemaps.  
